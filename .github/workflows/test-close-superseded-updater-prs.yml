@@ -22,6 +22,6 @@ jobs:
           sparse-checkout: .github/scripts
           persist-credentials: false
 
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
 
       - run: ./.github/scripts/close_superseded_updater_prs.py self-test
